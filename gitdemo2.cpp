@@ -6,7 +6,7 @@ int main()
 {
     cout << "hello world";
 
-    cout << "hi helloo";
+    cout << "hi";
     return 0;
 
 }
